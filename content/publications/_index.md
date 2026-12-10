@@ -124,6 +124,10 @@ description: "羅世宏教授正式學術出版清單，包括專書譯著、編
 <div class="publication-list">
 
 <div class="publication-item">
+<strong>羅世宏（2026）。</strong>〈安全化、平台化與和平新聞學：兩岸戰爭與和平前景的傳播學分析〉，收錄於傅大為（主編），《誰的島鏈？為何反戰？關於全球與台海戰爭局勢的思索》，頁273–299。廣場出版。<a href="https://www.books.com.tw/products/0011061892" target="_blank" rel="noopener">出版資訊</a>
+</div>
+
+<div class="publication-item">
 <strong>Lo, S. H. (2024).</strong> Peace-keeping role of independent fact-checking in polarized democracies: A case study of the Taiwan FactCheck Center during the 2024 Presidential Election. In N. Swanström &amp; F. Borges Månsson (Eds.), <em>Convergence of Disinformation: Examining Russia and China's Partnership in the Digital Age</em> (pp. 88–98). Nacka, Sweden: Institute for Security and Development Policy.
 </div>
 
