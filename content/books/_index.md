@@ -30,30 +30,36 @@ description: "羅世宏教授代表著作、譯著、編著與出版計畫，涵
   </div>
 
   <div class="book-feature-card book-meta-card">
-    <img class="book-feature-cover" src="/img/books/bw-the-giants-480.webp" srcset="/img/books/bw-the-giants-240.webp 240w, /img/books/bw-the-giants-480.webp 480w" sizes="(max-width: 768px) 88px, 120px" alt="在巨人之間：台灣的數位突圍" width="480" height="318" loading="lazy" decoding="async">
+    <a href="https://www.wunan.com.tw/bookdetail?NO=17954" target="_blank" rel="noopener noreferrer">
+      <img class="book-feature-cover" src="/img/books/bw-the-giants-480.webp" srcset="/img/books/bw-the-giants-240.webp 240w, /img/books/bw-the-giants-480.webp 480w" sizes="(max-width: 768px) 88px, 120px" alt="在巨人之間：台灣的數位突圍" width="480" height="318" loading="lazy" decoding="async">
+    </a>
     <div>
-      <h2>《在巨人之間：台灣的數位突圍——平台權力、民主韌性與第四條治理之路》</h2>
+      <h2>《在巨人之間：台灣的數位突圍，平台權力、民主韌性與第四條治理之路》</h2>
       <dl class="book-meta-list">
-        <div><dt>年份</dt><dd>即將出版</dd></div>
+        <div><dt>年份</dt><dd>2026</dd></div>
         <div><dt>類型</dt><dd>專書</dd></div>
         <div><dt>出版資訊</dt><dd>台北：五南圖書</dd></div>
         <div><dt>主題</dt><dd>通訊傳播政策與法規、平台監理政策、媒體政策、數位治理、民主韌性、第四條路</dd></div>
       </dl>
       <p>可作為通訊傳播政策教科書</p>
+      <p><a href="https://www.wunan.com.tw/bookdetail?NO=17954" target="_blank" rel="noopener noreferrer">五南購書</a></p>
     </div>
   </div>
 
    <div class="book-feature-card book-meta-card">
-    <img class="book-feature-cover" src="/img/books/IdeasfromRuins-480.webp" srcset="/img/books/IdeasfromRuins-240.webp 240w, /img/books/IdeasfromRuins-480.webp 480w" sizes="(max-width: 768px) 88px, 120px" alt="理論，從傷口長出來" width="480" height="317" loading="lazy" decoding="async">
+    <a href="https://www.wunan.com.tw/bookdetail?NO=17953" target="_blank" rel="noopener noreferrer">
+      <img class="book-feature-cover" src="/img/books/IdeasfromRuins-480.webp" srcset="/img/books/IdeasfromRuins-240.webp 240w, /img/books/IdeasfromRuins-480.webp 480w" sizes="(max-width: 768px) 88px, 120px" alt="理論，從傷口長出來" width="480" height="317" loading="lazy" decoding="async">
+    </a>
     <div>
-      <h2>《理論，從傷口長出來：十二位思想家，如何在戰爭、流亡和挫敗中重新理解媒體、權力與民主》</h2>
+      <h2>《理論，從傷口長出來：十二位思想家，如何在戰爭、流亡與挫敗中重新理解媒體、權力與民主》</h2>
       <dl class="book-meta-list">
-        <div><dt>年份</dt><dd>即將出版</dd></div>
+        <div><dt>年份</dt><dd>2026</dd></div>
         <div><dt>類型</dt><dd>專書</dd></div>
         <div><dt>出版資訊</dt><dd>台北：五南圖書</dd></div>
         <div><dt>主題</dt><dd>通訊傳播政策與法規、平台監理政策、媒體政策、數位治理、民主韌性、第四條路</dd></div>
       </dl>
       <p>可作為傳播理論教科書</p>
+      <p><a href="https://www.wunan.com.tw/bookdetail?NO=17953" target="_blank" rel="noopener noreferrer">五南購書</a></p>
     </div>
   </div>
 
