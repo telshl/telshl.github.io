@@ -196,7 +196,7 @@ description: "羅世宏教授正式學術出版清單，包括專書譯著、編
 <div class="publication-list">
 
 <div class="publication-item">
-<strong>2026。</strong>預定專題主講。2026華文媒體友誼會，論壇一「媒體無界・傳播無遠：全球華文媒體的跨域連結與創新」。2026年12月16日，10:10–10:35。
+<strong>2026。</strong>預定專題主講。2026華文媒體友誼會，論壇一「媒體無界・傳播無遠：全球華文媒體的跨域連結與創新」。佛光山法寶堂，2026年12月16日，10:10–10:35。
 </div>
 
 <div class="publication-item">
