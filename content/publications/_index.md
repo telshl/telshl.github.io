@@ -220,10 +220,6 @@ description: "羅世宏教授正式學術出版清單，包括專書譯著、編
 </div>
 
 <div class="publication-item">
-<strong>2025。</strong>與會貴賓。臺北市新聞記者公會第30屆第4次理監事聯席會議暨佛光山參訪。臺北市新聞記者公會主辦，高雄佛光山，2025年8月2日至3日（聯席會議於8月2日舉行）。<a href="https://www.tpeja.org.tw/news2detail_tw.php?id=6576" target="_blank" rel="noopener">活動紀錄</a>
-</div>
-
-<div class="publication-item">
 <strong>2021。</strong>與談人。「Future is NOW 展望NCC的現在與未來」學術研討會。財團法人電信技術中心主辦，2021年10月30日。
 </div>
 
