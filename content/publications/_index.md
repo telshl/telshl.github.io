@@ -19,11 +19,11 @@ description: "羅世宏教授正式學術出版清單，包括專書譯著、編
 </div>
 
 <div class="publication-item">
-<strong>羅世宏（2026）。</strong>《在巨人之間：台灣的數位突圍，平台權力、民主韌性與第四條治理之路》。台北：五南圖書。<a href="https://www.wunan.com.tw/bookdetail?NO=17954" target="_blank" rel="noopener noreferrer">五南購書</a>
+<strong>羅世宏（2026）。</strong>《在巨人之間：台灣的數位突圍，平台權力、民主韌性與第四條治理之路》。台北：五南圖書。<a href="https://www.wunan.com.tw/bookdetail?NO=17954" target="_blank" rel="noopener noreferrer">五南購書</a> · <a href="https://www.eslite.com/product/10012011042683286332003" target="_blank" rel="noopener noreferrer">誠品購書</a>
 </div>
 
 <div class="publication-item">
-<strong>羅世宏（2026）。</strong>《理論，從傷口長出來：十二位思想家，如何在戰爭、流亡與挫敗中重新理解媒體、權力與民主》。台北：五南圖書。<a href="https://www.wunan.com.tw/bookdetail?NO=17953" target="_blank" rel="noopener noreferrer">五南購書</a>
+<strong>羅世宏（2026）。</strong>《理論，從傷口長出來：十二位思想家，如何在戰爭、流亡與挫敗中重新理解媒體、權力與民主》。台北：五南圖書。<a href="https://www.wunan.com.tw/bookdetail?NO=17953" target="_blank" rel="noopener noreferrer">五南購書</a> · <a href="https://www.eslite.com/product/10012011042683286331006" target="_blank" rel="noopener noreferrer">誠品購書</a>
 </div>
 
 </div>
