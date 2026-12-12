@@ -42,7 +42,7 @@ description: "羅世宏教授代表著作、譯著、編著與出版計畫，涵
         <div><dt>主題</dt><dd>通訊傳播政策與法規、平台監理政策、媒體政策、數位治理、民主韌性、第四條路</dd></div>
       </dl>
       <p>可作為通訊傳播政策教科書</p>
-      <p><a href="https://www.wunan.com.tw/bookdetail?NO=17954" target="_blank" rel="noopener noreferrer">五南購書</a></p>
+      <p><a href="https://www.wunan.com.tw/bookdetail?NO=17954" target="_blank" rel="noopener noreferrer">五南購書</a> · <a href="https://www.eslite.com/product/10012011042683286332003" target="_blank" rel="noopener noreferrer">誠品購書</a></p>
     </div>
   </div>
 
@@ -59,7 +59,7 @@ description: "羅世宏教授代表著作、譯著、編著與出版計畫，涵
         <div><dt>主題</dt><dd>通訊傳播政策與法規、平台監理政策、媒體政策、數位治理、民主韌性、第四條路</dd></div>
       </dl>
       <p>可作為傳播理論教科書</p>
-      <p><a href="https://www.wunan.com.tw/bookdetail?NO=17953" target="_blank" rel="noopener noreferrer">五南購書</a></p>
+      <p><a href="https://www.wunan.com.tw/bookdetail?NO=17953" target="_blank" rel="noopener noreferrer">五南購書</a> · <a href="https://www.eslite.com/product/10012011042683286331006" target="_blank" rel="noopener noreferrer">誠品購書</a></p>
     </div>
   </div>
 
