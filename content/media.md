@@ -13,6 +13,20 @@ title: "媒體與訪談"
   <h3>2026</h3>
   <div class="media-archive-list">
     <article class="media-archive-item">
+      <div class="article-date">2026-12-17</div>
+      <div class="article-main">
+        <h4 class="article-title"><a href="https://www.merit-times.com.tw/NewsPage.aspx?unid=948639" target="_blank" rel="noopener">華文媒體聚佛光山 探討AI時代新局</a></h4>
+        <p class="article-meta"><span class="article-source">人間福報</span></p>
+      </div>
+    </article>
+    <article class="media-archive-item">
+      <div class="article-date">2026-12-17</div>
+      <div class="article-main">
+        <h4 class="article-title"><a href="https://lifenews.com.tw/635692" target="_blank" rel="noopener">AI時代媒體如何守住真實？近200名華文媒體人齊聚佛光山　聚焦人文使命</a></h4>
+        <p class="article-meta"><span class="article-source">民生電子報</span></p>
+      </div>
+    </article>
+    <article class="media-archive-item">
       <div class="article-date">2026-06-22</div>
       <div class="article-main">
         <h4 class="article-title"><a href="https://tcnn.org.tw/archives/278007" target="_blank" rel="noopener">全球新聞信任度近十年最低 社群片段傳播不利查核</a></h4>
