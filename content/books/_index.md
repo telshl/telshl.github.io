@@ -56,9 +56,10 @@ description: "羅世宏教授代表著作、譯著、編著與出版計畫，涵
         <div><dt>年份</dt><dd>2026</dd></div>
         <div><dt>類型</dt><dd>專書</dd></div>
         <div><dt>出版資訊</dt><dd>台北：五南圖書</dd></div>
-        <div><dt>主題</dt><dd>通訊傳播政策與法規、平台監理政策、媒體政策、數位治理、民主韌性、第四條路</dd></div>
+        <div><dt>主題</dt><dd>傳播理論、媒介思想史、知識分子、媒體與權力、民主與公共領域</dd></div>
       </dl>
       <p>可作為傳播理論教科書</p>
+      <p><a href="https://www.youtube.com/watch?v=XN2SDxMqUtU" target="_blank" rel="noopener noreferrer">作者短講：德布雷的媒介學怎麼來的？</a></p>
       <p><a href="https://www.wunan.com.tw/bookdetail?NO=17953" target="_blank" rel="noopener noreferrer">五南購書</a> · <a href="https://www.eslite.com/product/10012011042683286331006" target="_blank" rel="noopener noreferrer">誠品購書</a> · <a href="https://www.books.com.tw/products/0011070872" target="_blank" rel="noopener noreferrer">博客來購書</a></p>
     </div>
   </div>
